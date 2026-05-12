@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Character Selection Overlay -->
+        <div id="selection-screen">
+            <div class="selection-header">
+                <h1 class="game-title">DRAGON BALL Z</h1>
+                <h2 class="selection-title">SELECT YOUR FIGHTER</h2>
+            </div>
+
+            <div class="selection-container">
+                <!-- Player 1 Selection -->
+                <div class="player-section">
+                    <div class="player-label">
+                        <span class="player-number">P1</span>
+                        <span class="player-name" id="p1-name">GOKU</span>
+                    </div>
+                    <div class="character-scroll">
+                        <div class="character-track" data-player="1">
+                            <div class="char-card selected" data-char="goku" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">GOKU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="frieza" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">FRIEZA</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="buu" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">BUU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="gohan" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">GOHAN</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="maginbuu" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">MAGINBUU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="piccolo" data-player="1">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">PICCOLO</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="controls-hint"><strong>Click</strong> to select character</div>
+                </div>
+
+                <!-- VS Divider -->
+                <div class="vs-section">
+                    <div class="vs-icon">VS</div>
+                    <div class="versus-bg"></div>
+                </div>
+
+                <!-- Player 2 Selection -->
+                <div class="player-section">
+                    <div class="player-label">
+                        <span class="player-number">P2</span>
+                        <span class="player-name" id="p2-name">FRIEZA</span>
+                    </div>
+                    <div class="character-scroll">
+                        <div class="character-track" data-player="2">
+                            <div class="char-card" data-char="goku" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">GOKU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card selected" data-char="frieza" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">FRIEZA</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="buu" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">BUU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="gohan" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">GOHAN</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="maginbuu" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">MAGINBUU</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                            <div class="char-card" data-char="piccolo" data-player="2">
+                                <div class="char-portrait"></div>
+                                <div class="char-name">PICCOLO</div>
+                                <div class="char-stats">
+                                    <div class="stat"><span class="stat-label">ATK</span><span class="stat-bar atk"></span></div>
+                                    <div class="stat"><span class="stat-label">SPD</span><span class="stat-bar spd"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="controls-hint"><strong>Click</strong> to select character</div>
+                </div>
+            </div>
+
+            <!-- Map Selection -->
+            <div class="map-section">
+                <h3 class="map-title">SELECT STAGE</h3>
+                <div class="map-track-wrapper">
+                    <div class="map-track">
+                        <div class="map-card selected" data-map="assets/background/bg1.jpg">
+                            <div class="map-preview"></div>
+                            <div class="map-name">STAGE 1</div>
+                        </div>
+                        <div class="map-card" data-map="assets/background/map2.webp">
+                            <div class="map-preview"></div>
+                            <div class="map-name">STAGE 2</div>
+                        </div>
+                        <div class="map-card" data-map="assets/background/map3.jpg">
+                            <div class="map-preview"></div>
+                            <div class="map-name">STAGE 3</div>
+                        </div>
+                        <div class="map-card" data-map="assets/background/map4.jpg">
+                            <div class="map-preview"></div>
+                            <div class="map-name">STAGE 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Start Button -->
+            <button id="start-btn" class="fight-btn">
+                <span class="btn-text">FIGHT!</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+
+        <div id="ui-container" style="display: none;">
+            <!-- Health Bars -->
+            <div style="position: relative; width: 100%; display: flex; align-items: center; padding: 20px;">
+                <!-- Player 1 Health -->
+                <div style="position: relative; width: 100%; display: flex; justify-content: flex-end; border-top: 4px solid white; border-left: 4px solid white; border-bottom: 4px solid white;">
+                    <div style="background-color: red; height: 30px; width: 100%;"></div>
+                    <div id="p1-health" style="position: absolute; background: #81b214; top: 0; right: 0; bottom: 0; width: 100%; transition: width 0.2s;"></div>
+                </div>
+
+                <!-- Timer -->
+                <div id="timer" style="background-color: black; width: 100px; height: 50px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: white; border: 4px solid white;">60</div>
+
+                <!-- Player 2 Health -->
+                <div style="position: relative; width: 100%; border-top: 4px solid white; border-right: 4px solid white; border-bottom: 4px solid white;">
+                    <div style="background-color: red; height: 30px; width: 100%;"></div>
+                    <div id="p2-health" style="position: absolute; background: #81b214; top: 0; left: 0; bottom: 0; width: 100%; transition: width 0.2s;"></div>
+                </div>
+            </div>
+
+            <!-- Mana Bars -->
+            <div style="position: absolute; top: 70px; left: 0; right: 0; display: flex; justify-content: space-between; padding: 0 40px;">
+                <div style="width: 30%;">
+                    <div id="p1-mana-container" style="width: 100%; height: 8px; background: #222; border: 2px solid #fff; border-radius: 4px; overflow: hidden;">
+                        <div id="p1-mana" style="width: 0%; height: 100%; background: #3498db; transition: width 0.3s;"></div>
+                    </div>
+                </div>
+                <div style="width: 30%; text-align: right;">
+                    <div id="p2-mana-container" style="width: 100%; height: 8px; background: #222; border: 2px solid #fff; border-radius: 4px; overflow: hidden;">
+                        <div id="p2-mana" style="width: 0%; height: 100%; background: #3498db; transition: width 0.3s;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pause Button -->
+            <button id="pause-btn" style="position: absolute; top: 110px; right: 20px; padding: 8px 16px; font-size: 14px; background: rgba(0,0,0,0.7); color: white; border: 2px solid #fff; border-radius: 5px; cursor: pointer;">PAUSE</button>
+        </div>
+
+        <!-- Pause Menu Overlay -->
+        <div id="pause-menu" style="display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 30; flex-direction: column; align-items: center; justify-content: center; color: white;">
+            <h2 style="font-size: 48px; color: #f1c40f; text-shadow: 3px 3px #000; margin-bottom: 40px;">PAUSED</h2>
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <button id="resume-btn" style="padding: 15px 50px; font-size: 24px; background: #27ae60; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold;">RESUME</button>
+                <button id="volume-btn" style="padding: 15px 50px; font-size: 24px; background: #2980b9; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold;">VOLUME: <span id="volume-display">50%</span></button>
+                <button id="main-menu-btn" style="padding: 15px 50px; font-size: 24px; background: #c0392b; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold;">MAIN MENU</button>
+            </div>
+            <div id="volume-slider-container" style="display: none; margin-top: 20px;">
+                <input type="range" id="volume-slider" min="0" max="100" value="50" style="width: 200px;">
+            </div>
+        </div>
+
+        <!-- Game Over Overlay -->
+        <div id="game-over" style="display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 25; flex-direction: column; align-items: center; justify-content: center; color: white;">
+            <h1 id="winner-text" style="font-size: 64px; color: #f1c40f; text-shadow: 4px 4px #000;"></h1>
+            <button id="restart-btn" style="margin-top: 40px; padding: 15px 50px; font-size: 24px; background: #e67e22; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold;">PLAY AGAIN</button>
+            <button id="menu-btn" style="margin-top: 20px; padding: 15px 50px; font-size: 24px; background: #7f8c8d; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold;">MAIN MENU</button>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
